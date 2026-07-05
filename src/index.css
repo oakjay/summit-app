@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-display: 'Fraunces', 'Georgia', serif;
+
+  --color-summit-950: #0b0e12;
+  --color-summit-900: #12161b;
+  --color-summit-800: #1b2128;
+  --color-summit-700: #2a323c;
+  --color-summit-ridge: #3d4a56;
+  --color-summit-mist: #93a3af;
+  --color-summit-amber: #d9a441;
+  --color-summit-amber-bright: #e8bd6a;
+  --color-summit-danger: #c2634f;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-summit-950);
+  color: #f4f2ee;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-summit-700);
+  border-radius: 8px;
+}
+
+.leaflet-popup-content-wrapper {
+  background: var(--color-summit-900);
+  color: #f4f2ee;
+  border-radius: 12px;
+}
+.leaflet-popup-tip {
+  background: var(--color-summit-900);
+}
+
+.input {
+  width: 100%;
+  background: var(--color-summit-800);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  padding: 0.9rem 1.25rem;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+.input:focus {
+  border-color: var(--color-summit-amber);
+}
